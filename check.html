@@ -1,3 +1,0 @@
-<!DOCTYPE html><meta charset=utf-8><title>Connection check</title><pre id=o>checking</pre><script>
-const A='https://script.google.com/macros/s/AKfycbwrsRpUBRKd9WcSDeD-8nf_74gBtwRbezko58jhRVwjpqqoJoJ38fst8SdlPZnhBZgU/exec';
-(async()=>{let s='';for(const q of [['nosuch',[]],['readAll_',[]],['sync',['none','']]]){const t=performance.now();try{const r=await fetch(A,{method:'POST',body:JSON.stringify(q)});s+=q[0]+' -> '+(await r.text()).slice(0,200)+' '+Math.round(performance.now()-t)+'ms\n'}catch(e){s+=q[0]+' FAILED '+e+'\n'}}o.textContent=s+'finished'})()</script>
